@@ -78,10 +78,6 @@ def answer_question(question: str) -> dict:
 # STYLING (Minimalist Enterprise Theme)
 # ─────────────────────────────────────────────
 
-# ─────────────────────────────────────────────
-# STYLING (Minimalist Enterprise Theme - High Legibility)
-# ─────────────────────────────────────────────
-
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap');
@@ -90,7 +86,6 @@ st.markdown("""
 html, body, [class*="css"] {
     font-family: 'Inter', sans-serif;
     color: #EDEDED;
-    font-size: 18px !important; /* Bumped base font size from Streamlit's default 16px */
 }
 
 /* Deep, clean background */
@@ -105,10 +100,6 @@ html, body, [class*="css"] {
 }
 
 /* Headings */
-h1 { font-size: 2.2rem !important; }
-h2 { font-size: 1.75rem !important; }
-h3 { font-size: 1.4rem !important; }
-h4 { font-size: 1.15rem !important; }
 h1, h2, h3, h4 {
     font-weight: 600 !important;
     color: #FFFFFF !important;
@@ -121,7 +112,6 @@ h1, h2, h3, h4 {
     border: 1px solid #333333 !important;
     border-radius: 8px !important;
     color: #EDEDED !important;
-    font-size: 1.1rem !important; /* Increased input text size */
 }
 [data-testid="stChatInput"] textarea:focus {
     border-color: #3B82F6 !important;
@@ -132,7 +122,6 @@ h1, h2, h3, h4 {
 .stButton>button {
     border-radius: 6px !important;
     font-weight: 500 !important;
-    font-size: 1rem !important; /* Increased button text */
     border: 1px solid #333333 !important;
     background: #1A1A1A !important;
     color: #EDEDED !important;
@@ -158,8 +147,8 @@ h1, h2, h3, h4 {
     border: 1px solid #2D3748;
     color: #63B3ED;
     font-family: 'Fira Code', monospace;
-    font-size: 0.9rem; /* Bumped from 0.75rem */
-    padding: 4px 12px;
+    font-size: 0.75rem;
+    padding: 2px 10px;
     border-radius: 4px;
     margin-bottom: 12px;
 }
@@ -169,43 +158,40 @@ h1, h2, h3, h4 {
     border: 1px solid #222222;
     border-left: 3px solid #3B82F6;
     border-radius: 4px;
-    padding: 12px 16px;
+    padding: 10px 14px;
     margin: 6px 0;
     font-family: 'Fira Code', monospace;
-    font-size: 0.95rem; /* Bumped from 0.8rem */
+    font-size: 0.8rem;
     color: #A0AEC0;
-    line-height: 1.5;
 }
 
 .stat-card {
     background: #111111;
     border: 1px solid #222222;
     border-radius: 6px;
-    padding: 16px;
-    margin-bottom: 12px;
+    padding: 14px;
+    margin-bottom: 10px;
 }
 .stat-card .ns-name {
     font-family: 'Fira Code', monospace;
-    font-size: 1.1rem; /* Bumped from 0.85rem */
+    font-size: 0.85rem;
     color: #E2E8F0;
     font-weight: 600;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
 }
 .stat-card .ns-desc {
-    font-size: 1rem; /* Bumped from 0.8rem */
+    font-size: 0.8rem;
     color: #718096;
-    margin-bottom: 10px;
-    line-height: 1.4;
+    margin-bottom: 8px;
 }
 .stat-card .ns-files {
-    font-size: 0.9rem; /* Bumped from 0.75rem */
+    font-size: 0.75rem;
     color: #4A5568;
     font-family: 'Fira Code', monospace;
-    margin-bottom: 10px;
-    line-height: 1.4;
+    margin-bottom: 8px;
 }
 .stat-card .ns-count {
-    font-size: 0.9rem; /* Bumped from 0.75rem */
+    font-size: 0.75rem;
     color: #48BB78;
     font-family: 'Inter', sans-serif;
     font-weight: 500;
@@ -227,7 +213,7 @@ if "messages" not in st.session_state:
 with st.sidebar:
     st.markdown("## ⚡ Knowledge Router")
     st.markdown(
-        "<p style='color:#718096;font-size:0.95rem;margin-top:-10px;'>System Administration Panel</p>",
+        "<p style='color:#718096;font-size:0.8rem;margin-top:-10px;'>System Administration Panel</p>",
         unsafe_allow_html=True
     )
     st.divider()
@@ -350,7 +336,7 @@ with st.sidebar:
 
 st.title("System Query Interface")
 st.markdown(
-    "<p style='color:#718096; font-size:1.15rem; margin-top:-15px; margin-bottom: 2rem;'>"
+    "<p style='color:#718096; font-size:1rem; margin-top:-15px; margin-bottom: 2rem;'>"
     "Secure NLP connection active. Input queries to query your provisioned vector databases.</p>",
     unsafe_allow_html=True
 )
