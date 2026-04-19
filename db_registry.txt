@@ -1,0 +1,5 @@
+[Namespace: ai_research] - Academic research and studies related to artificial intelligence, machine learning, and related topics.
+[Namespace: financial_reports] - This namespace covers financial data, market trends, and company performance reports.
+[Namespace: legal_studies] - This namespace covers academic research and studies related to law, including constitutional law, case studies, and court proceedings.
+[Namespace: pdf_documents] - Dense academic text on various concepts, including AI and machine learning.
+[Namespace: academic_research] - This namespace covers academic research and studies across various disciplines, including science, technology, engineering, and mathematics.

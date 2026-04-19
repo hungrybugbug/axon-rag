@@ -1,0 +1,9 @@
+.env
+rag-system/
+chroma_db/
+__pycache__/
+*.pyc
+.DS_Store
+*.pdf
+*.csv
+documents/
